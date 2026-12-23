@@ -7,13 +7,14 @@ redirect_from:
   - /about.html
 ---
 **Welcome!**
-I am a Ph.D. candidate in Management Science and Engineering at Zhejiang University (ZJU), expecting to graduate in December 2026. My research lies in behavioral and experimental economics, with a focus on peer effects, social networks, habit formation, and decision-making. I am fortunate to be advised by Professor [Fadong Chen](https://fadongchen.weebly.com/) (ZJU), Professor [Colin Camerer](https://www.hss.caltech.edu/people/colin-f-camerer) (Caltech), and Professor [Yubai Yuan](https://yubaiyuan-stats.github.io/) (Penn State).
 
-**I am seeking postdoctoral positions and will be available to begin in 2027, after completing my Ph.D.** Please feel free to [reach out](mailto:hanjt@zju.edu.cn).
+I am a Ph.D. candidate in Management Science and Engineering at Zhejiang University (ZJU), advised by Professor [Fadong Chen](https://fadongchen.weebly.com/). I expect to graduate in March 2027. From November 2023 to October 2025, I was a visiting student researcher at the California Institute of Technology (Caltech), working with Professor [Colin F. Camerer](https://www.hss.caltech.edu/people/colin-f-camerer).
 
-My research investigates how system-gaming behavior spreads through social networks, combining natural experiments, archival data, and machine learning methods to understand how peer influence drives these behaviors and the development of related habits.
+My research interests lie in behavioral and experimental economics, with a focus on peer effects, judgment and decision making, and neuroeconomics.
 
-I spent two years as a visiting student at Caltech, working with Professor Camerer, where I had the opportunity to explore the formation of habits in greater depth.
+I study how social interactions and institutional incentives shape individual behavior. My current research examines how people respond to performance targets, how honest participation and strategic misconduct spread through social networks, and how these behavioral patterns evolve over time. I combine large-scale behavioral data, field and laboratory experiments, and machine learning methods.
+
+**I am seeking postdoctoral positions starting in 2027, following the completion of my Ph.D.** Please feel free to [contact me](mailto:hanjt@zju.edu.cn).
 
 
 <!-- In the future, I hope to study dishonest behavior in a lab to gain insights into why people make these choices.-->
